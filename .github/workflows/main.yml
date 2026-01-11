@@ -2,7 +2,7 @@ name: Envoi automatique bulletin BRVM
 
 on:
   schedule:
-    - cron: '0 10 * * *'   # Tous les jours à 10h UTC (heure Abidjan)
+    - cron: '0 10 * * *'  # Tous les jours à 10h UTC (heure d'Abidjan)
   workflow_dispatch:
 
 jobs:
@@ -16,11 +16,10 @@ jobs:
       - name: Installation de Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
-     steps:
-  - name: Install dependencies
-    run: pip install requests
+      - name: Installation des dépendances
+        run: pip install requests
 
       - name: Exécution du script
         env:
