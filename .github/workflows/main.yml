@@ -3,7 +3,7 @@ name: Envoi automatique bulletin BRVM
 on:
   schedule:
     - cron: '0 10 * * *'   # Tous les jours à 10h UTC (heure Abidjan)
-  workflow_dispatch:       # Permet lancement manuel
+  workflow_dispatch:
 
 jobs:
   run-script:
@@ -26,5 +26,4 @@ jobs:
         env:
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
         run: |
-          python "SCRIPT ENVOI DE BULLETIN PAR MAIL.py"
-SS
+          python send_brvm_bulletin.py
