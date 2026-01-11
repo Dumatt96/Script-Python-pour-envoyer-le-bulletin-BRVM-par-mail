@@ -18,9 +18,9 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Installation des dépendances
-        run: |
-          pip install requests beautifulsoup4
+     steps:
+  - name: Install dependencies
+    run: pip install requests
 
       - name: Exécution du script
         env:
