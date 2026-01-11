@@ -2,7 +2,8 @@ name: Envoi automatique bulletin BRVM
 
 on:
   schedule:
-    - cron: '0 10 * * *'  # Tous les jours à 10h UTC (heure d'Abidjan)
+    # Tous les jours à 10h heure locale Abidjan (UTC+0)
+    - cron: '0 10 * * *'
   workflow_dispatch:
 
 jobs:
